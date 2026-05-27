@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>She Can Foundation</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f5f7fa;
+      color:#333;
+      line-height:1.6;
+    }
+
+    /* Navbar */
+    header{
+      background:#6a5acd;
+      color:white;
+      padding:15px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    header h1{
+      font-size:28px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+      font-weight:bold;
+    }
+
+    nav a:hover{
+      text-decoration:underline;
+    }
+
+    /* Hero Section */
+    .hero{
+      height:90vh;
+      background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+      url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop') center/cover;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero-content h2{
+      font-size:48px;
+      margin-bottom:15px;
+    }
+
+    .hero-content p{
+      font-size:20px;
+      margin-bottom:25px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:12px 25px;
+      background:#ffb703;
+      color:black;
+      text-decoration:none;
+      border-radius:5px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#ffaa00;
+      transform:scale(1.05);
+    }
+
+    /* About Section */
+    .about{
+      padding:60px 20px;
+      text-align:center;
+      max-width:900px;
+      margin:auto;
+    }
+
+    .about h2{
+      font-size:36px;
+      color:#6a5acd;
+      margin-bottom:20px;
+    }
+
+    .about p{
+      font-size:18px;
+      color:#555;
+    }
+
+    /* Image Section */
+    .image-section{
+      text-align:center;
+      padding:20px;
+    }
+
+    .image-section img{
+      width:80%;
+      max-width:700px;
+      border-radius:10px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    /* Join Section */
+    .join{
+      background:#6a5acd;
+      color:white;
+      text-align:center;
+      padding:60px 20px;
+      margin-top:40px;
+    }
+
+    .join h2{
+      font-size:36px;
+      margin-bottom:15px;
+    }
+
+    .join p{
+      margin-bottom:25px;
+      font-size:18px;
+    }
+
+    /* Footer */
+    footer{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:15px;
+      margin-top:20px;
+    }
+
+    /* Responsive Design */
+    @media(max-width:768px){
+      .hero-content h2{
+        font-size:32px;
+      }
+
+      .hero-content p{
+        font-size:16px;
+      }
+
+      header{
+        flex-direction:column;
+      }
+
+      nav{
+        margin-top:10px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>She Can Foundation</h1>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#join">Join Us</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h2>Empowering Students Through Opportunities</h2>
+
+      <p>
+        She Can Foundation helps students learn, grow,
+        and build confidence through real opportunities.
+      </p>
+
+      <a href="#join" class="btn">Volunteer / Join Us</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <h2>About Us</h2>
+
+    <p>
+      She Can Foundation is dedicated to supporting students
+      by creating opportunities where they can learn new skills,
+      gain experience, and grow without fear of rejection.
+      We believe every student deserves a fair chance to explore
+      technology and innovation.
+    </p>
+  </section>
+
+  <!-- Image Section -->
+  <section class="image-section">
+    <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1200&auto=format&fit=crop"
+      alt="Students Learning Together">
+  </section>
+
+  <!-- Join Section -->
+  <section class="join" id="join">
+    <h2>Become a Volunteer</h2>
+
+    <p>
+      Join our mission to inspire students and help build
+      a better learning environment for everyone.
+    </p>
+
+    <a href="#" class="btn">Join Now</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 She Can Foundation | Designed by Sravanthi</p>
+  </footer>
+
+</body>
+</html>
